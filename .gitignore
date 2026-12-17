@@ -1,0 +1,30 @@
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+node_modules/
+dist/
+# Local data, model weights and media
+data/
+weights/
+models/
+*.db
+*.sqlite*
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.mp3
+*.wav
+*.mp4
+*.zip
+.DS_Store
+Thumbs.db
