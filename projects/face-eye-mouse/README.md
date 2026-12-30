@@ -18,6 +18,6 @@
 
 Python, OpenCV, YOLO 기반 검출 및 분류, 마우스 제어. 사용자별 인식 안정성과 정량 성능은 추가 검증이 필요합니다. 팀 소스 및 학습 모델·데이터는 공개 권한 확인 전까지 이 저장소에 포함하지 않습니다.
 
-**[상세 포트폴리오 PDF 보기](https://drive.google.com/file/d/1DkL-REqeoVdOcGP_JfEzsxhiM4544xN3/view?usp=sharing)**
+**[상세 포트폴리오 PDF 보기](https://drive.google.com/file/d/1IXNRXkHBAOnAu_2kZN4-D99Cvg7eNr4i/view?usp=sharing)**
 
 [← 전체 포트폴리오](../../README.md)

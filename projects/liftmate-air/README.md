@@ -20,6 +20,6 @@
 
 팀은 ROS 2 Humble, Gazebo Harmonic, RViz2, SLAM 및 경로 계획으로 가상시험을 수행했습니다. 가상시험 결과는 실제 하드웨어 제작 완료 또는 실물 정격 하중·안전 성능 보장을 의미하지 않습니다. 원본 시뮬레이션 소스는 이 공개본에 없습니다.
 
-**[상세 포트폴리오 PDF 보기](https://drive.google.com/file/d/1JV8cjnPrixf-waXpLDduS-QUDqkdPlzz/view?usp=sharing)**
+**[상세 포트폴리오 PDF 보기](https://drive.google.com/file/d/1ymY1hWUrcDoyQ02q6S7g0y7R3fVAgv1K/view?usp=sharing)**
 
 [← 전체 포트폴리오](../../README.md)

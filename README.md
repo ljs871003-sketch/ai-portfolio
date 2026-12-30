@@ -6,8 +6,8 @@
 
 | 프로젝트 | 주요 내용 | 공개 자료 |
 |---|---|---|
-| **Face Eye Mouse** | 얼굴·눈동자 기반 마우스 제어 및 접근성 지원 | [프로젝트 기록](projects/face-eye-mouse/README.md) · [상세 포트폴리오](https://drive.google.com/file/d/1DkL-REqeoVdOcGP_JfEzsxhiM4544xN3/view?usp=sharing) |
-| **LiftMate Air** | 독립형 4모듈 가구 부양·운반 시스템 가상환경 검증 | [프로젝트 기록](projects/liftmate-air/README.md) · [상세 포트폴리오](https://drive.google.com/file/d/1JV8cjnPrixf-waXpLDduS-QUDqkdPlzz/view?usp=sharing) |
+| **Face Eye Mouse** | 얼굴·눈동자 기반 마우스 제어 및 접근성 지원 | [프로젝트 기록](projects/face-eye-mouse/README.md) · [상세 포트폴리오](https://drive.google.com/file/d/1IXNRXkHBAOnAu_2kZN4-D99Cvg7eNr4i/view?usp=sharing) |
+| **LiftMate Air** | 독립형 4모듈 가구 부양·운반 시스템 가상환경 검증 | [프로젝트 기록](projects/liftmate-air/README.md) · [상세 포트폴리오](https://drive.google.com/file/d/1ymY1hWUrcDoyQ02q6S7g0y7R3fVAgv1K/view?usp=sharing) |
 
 ## 개인 개발 및 AI 기술 활용
 
